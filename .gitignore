@@ -1,0 +1,8 @@
+T1.ATWP
+*.uvoptx
+*.icf
+*.o
+*.d
+project/MDK_V5/objects
+project/MDK_V5/listings
+libraries/
