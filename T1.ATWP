@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+    <WorkBenchVersion>
+        <Version>V1.2.02</Version>
+    </WorkBenchVersion>
+    <MCUInfo>
+        <MCUSerials>AT32F403A</MCUSerials>
+        <MCUName>AT32F403AVGT7</MCUName>
+        <MCUPackage>LQFP100</MCUPackage>
+    </MCUInfo>
+    <ACC>
+        <Mode>
+            <ModeSub name="ACC_State" value="TRUE"/>
+        </Mode>
+    </ACC>
+    <ADC1>
+        <Mode>
+            <ModeSub name="IN0" value="TRUE"/>
+            <ModeSub name="IN4" value="TRUE"/>
+            <ModeSub name="IN8" value="TRUE"/>
+            <ModeSub name="IN9" value="TRUE"/>
+            <ModeSub name="IN14" value="TRUE"/>
+            <ModeSub name="IN15" value="TRUE"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="OrdinaryTriggerSource" value="ADC12_ORDINARY_TRIG_SOFTWARE"/>
+            <ParametersSub name="NbrOfOrdinarySequence" value="6"/>
+            <ParametersSub name="Channel_OrdinarySequence_1" value="ADC_CHANNEL_0"/>
+            <ParametersSub name="SamplingTime_OrdinarySequence_1" value="ADC_SAMPLETIME_13_5"/>
+            <ParametersSub name="SamplingRate_OrdinarySequence_1" value="0.769"/>
+            <ParametersSub name="Channel_OrdinarySequence_2" value="ADC_CHANNEL_4"/>
+            <ParametersSub name="SamplingTime_OrdinarySequence_2" value="ADC_SAMPLETIME_13_5"/>
+            <ParametersSub name="SamplingRate_OrdinarySequence_2" value="0.769"/>
+            <ParametersSub name="Channel_OrdinarySequence_3" value="ADC_CHANNEL_8"/>
+            <ParametersSub name="SamplingTime_OrdinarySequence_3" value="ADC_SAMPLETIME_13_5"/>
+            <ParametersSub name="SamplingRate_OrdinarySequence_3" value="0.769"/>
+            <ParametersSub name="Channel_OrdinarySequence_4" value="ADC_CHANNEL_9"/>
+            <ParametersSub name="SamplingTime_OrdinarySequence_4" value="ADC_SAMPLETIME_13_5"/>
+            <ParametersSub name="SamplingRate_OrdinarySequence_4" value="0.769"/>
+            <ParametersSub name="Channel_OrdinarySequence_5" value="ADC_CHANNEL_14"/>
+            <ParametersSub name="SamplingTime_OrdinarySequence_5" value="ADC_SAMPLETIME_13_5"/>
+            <ParametersSub name="SamplingRate_OrdinarySequence_5" value="0.769"/>
+            <ParametersSub name="Channel_OrdinarySequence_6" value="ADC_CHANNEL_15"/>
+            <ParametersSub name="SamplingTime_OrdinarySequence_6" value="ADC_SAMPLETIME_13_5"/>
+            <ParametersSub name="SamplingRate_OrdinarySequence_6" value="0.769"/>
+        </Parameters>
+    </ADC1>
+    <ADC3>
+        <Mode>
+            <ModeSub name="IN10" value="TRUE"/>
+            <ModeSub name="IN11" value="TRUE"/>
+            <ModeSub name="IN12" value="TRUE"/>
+            <ModeSub name="IN13" value="TRUE"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="NbrOfOrdinarySequence" value="4"/>
+            <ParametersSub name="Channel_OrdinarySequence_1" value="ADC_CHANNEL_10"/>
+            <ParametersSub name="SamplingTime_OrdinarySequence_1" value="ADC_SAMPLETIME_13_5"/>
+            <ParametersSub name="SamplingRate_OrdinarySequence_1" value="0.769"/>
+            <ParametersSub name="Channel_OrdinarySequence_2" value="ADC_CHANNEL_11"/>
+            <ParametersSub name="SamplingTime_OrdinarySequence_2" value="ADC_SAMPLETIME_13_5"/>
+            <ParametersSub name="SamplingRate_OrdinarySequence_2" value="0.769"/>
+            <ParametersSub name="Channel_OrdinarySequence_3" value="ADC_CHANNEL_12"/>
+            <ParametersSub name="SamplingTime_OrdinarySequence_3" value="ADC_SAMPLETIME_13_5"/>
+            <ParametersSub name="SamplingRate_OrdinarySequence_3" value="0.769"/>
+            <ParametersSub name="Channel_OrdinarySequence_4" value="ADC_CHANNEL_13"/>
+            <ParametersSub name="SamplingTime_OrdinarySequence_4" value="ADC_SAMPLETIME_13_5"/>
+            <ParametersSub name="SamplingRate_OrdinarySequence_4" value="0.769"/>
+        </Parameters>
+    </ADC3>
+    <CRM>
+        <Mode>
+            <ModeSub name="HEXT" value="HEXT-External-Oscillator"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="HEXT" value="HEXT_CRYSTAL"/>
+        </Parameters>
+    </CRM>
+    <DEBUG>
+        <Mode>
+            <ModeSub name="Debug interface" value="SWD"/>
+        </Mode>
+    </DEBUG>
+    <SYSTEM>
+        <Mode>
+            <ModeSub name="Time_Base" value="SysTick"/>
+        </Mode>
+    </SYSTEM>
+    <TMR2>
+        <Mode>
+            <ModeSub name="Activated" value="TRUE"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="DividerValue" value="239"/>
+            <ParametersSub name="Period" value="1000"/>
+        </Parameters>
+        <Interrupts>
+            <InterruptsSub name="Interrupt_OVFIF" value="TRUE"/>
+        </Interrupts>
+    </TMR2>
+    <TMR3>
+        <Mode>
+            <ModeSub name="Activated" value="TRUE"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="DividerValue" value="2399"/>
+            <ParametersSub name="Period" value="9"/>
+        </Parameters>
+        <Interrupts>
+            <InterruptsSub name="Interrupt_OVFIF" value="TRUE"/>
+        </Interrupts>
+    </TMR3>
+    <TMR4>
+        <Mode>
+            <ModeSub name="Activated" value="TRUE"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="DividerValue" value="23"/>
+            <ParametersSub name="Period" value="9"/>
+        </Parameters>
+    </TMR4>
+    <USART1>
+        <Mode>
+            <ModeSub name="Mode" value="Asynchronous"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="RealBaudRate" value="115163"/>
+        </Parameters>
+        <Interrupts>
+            <InterruptsSub name="Interrupt_RDBF" value="TRUE"/>
+        </Interrupts>
+    </USART1>
+    <USART2>
+        <Mode>
+            <ModeSub name="Mode" value="Asynchronous"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="RealBaudRate" value="115163"/>
+        </Parameters>
+        <Interrupts>
+            <InterruptsSub name="Interrupt_RDBF" value="TRUE"/>
+        </Interrupts>
+    </USART2>
+    <USART3>
+        <Mode>
+            <ModeSub name="Mode" value="Asynchronous"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="RealBaudRate" value="115163"/>
+        </Parameters>
+        <Interrupts>
+            <InterruptsSub name="Interrupt_RDBF" value="TRUE"/>
+        </Interrupts>
+    </USART3>
+    <UART4>
+        <Mode>
+            <ModeSub name="Mode" value="Asynchronous"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="RealBaudRate" value="115163"/>
+        </Parameters>
+        <Interrupts>
+            <InterruptsSub name="Interrupt_RDBF" value="TRUE"/>
+        </Interrupts>
+    </UART4>
+    <USART6>
+        <Mode>
+            <ModeSub name="Mode" value="Asynchronous"/>
+        </Mode>
+        <Parameters>
+            <ParametersSub name="RealBaudRate" value="115163"/>
+        </Parameters>
+        <Interrupts>
+            <InterruptsSub name="Interrupt_RDBF" value="TRUE"/>
+        </Interrupts>
+    </USART6>
+    <USBFS>
+        <Mode>
+            <ModeSub name="Device" value="TRUE"/>
+        </Mode>
+    </USBFS>
+    <DMA>
+        <ADC1>
+            <ParametersSub name="Instance" value="DMA1_Channel1"/>
+            <ParametersSub name="Mode" value="FALSE"/>
+            <ParametersSub name="Interrupt_FDT" value="ENABLE"/>
+        </ADC1>
+        <ADC3>
+            <ParametersSub name="Instance" value="DMA1_Channel2"/>
+            <ParametersSub name="Mode" value="FALSE"/>
+            <ParametersSub name="Interrupt_FDT" value="ENABLE"/>
+        </ADC3>
+    </DMA>
+    <NVIC>
+        <SysTick_Handler>1;15;0;0;0</SysTick_Handler>
+        <FLASH_IRQHandler>0;0;0;0;0</FLASH_IRQHandler>
+        <CRM_IRQHandler>0;0;0;0;0</CRM_IRQHandler>
+        <DMA1_Channel1_IRQHandler>1;0;0;0;0</DMA1_Channel1_IRQHandler>
+        <DMA1_Channel2_IRQHandler>1;0;0;0;0</DMA1_Channel2_IRQHandler>
+        <ADC1_2_IRQHandler>0;0;0;0;0</ADC1_2_IRQHandler>
+        <TMR2_GLOBAL_IRQHandler>1;0;0;0;0</TMR2_GLOBAL_IRQHandler>
+        <TMR3_GLOBAL_IRQHandler>1;0;0;0;0</TMR3_GLOBAL_IRQHandler>
+        <TMR4_GLOBAL_IRQHandler>1;0;0;0;0</TMR4_GLOBAL_IRQHandler>
+        <USART1_IRQHandler>1;0;0;0;0</USART1_IRQHandler>
+        <USART2_IRQHandler>1;0;0;0;0</USART2_IRQHandler>
+        <USART3_IRQHandler>1;0;0;0;0</USART3_IRQHandler>
+        <USBFSWakeUp_IRQHandler>0;0;0;0;0</USBFSWakeUp_IRQHandler>
+        <ADC3_IRQHandler>0;0;0;0;0</ADC3_IRQHandler>
+        <UART4_IRQHandler>1;0;0;0;0</UART4_IRQHandler>
+        <ACC_IRQHandler>0;0;0;0;0</ACC_IRQHandler>
+        <USBFS_MAPH_IRQHandler>0;0;0;0;0</USBFS_MAPH_IRQHandler>
+        <USBFS_MAPL_IRQHandler>0;0;0;0;0</USBFS_MAPL_IRQHandler>
+        <USART6_IRQHandler>1;0;0;0;0</USART6_IRQHandler>
+    </NVIC>
+    <ClockConfiguration>
+        <rtcsel>0</rtcsel>
+        <hext>8.000000</hext>
+        <hextdiv>2</hextdiv>
+        <pllhextdiv>0</pllhextdiv>
+        <pllrcs>0</pllrcs>
+        <pllmult>30</pllmult>
+        <sclkselect>1</sclkselect>
+        <ahbdiv>1</ahbdiv>
+        <apb1div>2</apb1div>
+        <apb2div>2</apb2div>
+        <usbdiv>4.0</usbdiv>
+        <hicktousb>1</hicktousb>
+        <hicktosclk>0</hicktosclk>
+        <clkout>0</clkout>
+        <clkoutdiv>1</clkoutdiv>
+        <adcdiv>6</adcdiv>
+        <systicsel>8</systicsel>
+    </ClockConfiguration>
+    <PINInfo>
+        <PinSub pinname="PE2" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PE3" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PE4" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PE5" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="HEXT_IN" signalname="CRM_HEXT_IN" signaltype="2"/>
+        <PinSub pinname="HEXT_OUT" signalname="CRM_HEXT_OUT" signaltype="2"/>
+        <PinSub pinname="PC0" signalname="ADC3_IN10" signaltype="2"/>
+        <PinSub pinname="PC1" signalname="ADC3_IN11" signaltype="2"/>
+        <PinSub pinname="PC2" signalname="ADC3_IN12" signaltype="2"/>
+        <PinSub pinname="PC3" signalname="ADC3_IN13" signaltype="2"/>
+        <PinSub pinname="PA0" signalname="ADC1_IN0" signaltype="2"/>
+        <PinSub pinname="PA1" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PA2" signalname="USART2_TX" signaltype="2"/>
+        <PinSub pinname="PA3" signalname="USART2_RX" signaltype="2"/>
+        <PinSub pinname="PA4" signalname="ADC1_IN4" signaltype="2"/>
+        <PinSub pinname="PC4" signalname="ADC1_IN14" signaltype="2"/>
+        <PinSub pinname="PC5" signalname="ADC1_IN15" signaltype="2"/>
+        <PinSub pinname="PB0" signalname="ADC1_IN8" signaltype="2"/>
+        <PinSub pinname="PB1" signalname="ADC1_IN9" signaltype="2"/>
+        <PinSub pinname="PE7" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PE8" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PE9" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PE10" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PE11" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PE12" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PE13" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PE14" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PE15" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PB10" signalname="USART3_TX" signaltype="2"/>
+        <PinSub pinname="PB11" signalname="USART3_RX" signaltype="2"/>
+        <PinSub pinname="PB12" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PB13" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PB14" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PB15" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PD8" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PD9" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PD10" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PD11" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PD12" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PD13" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PD14" signalname="GPIO_Input" signaltype="3"/>
+        <PinSub pinname="PC6" signalname="USART6_TX" signaltype="2"/>
+        <PinSub pinname="PC7" signalname="USART6_RX" signaltype="2"/>
+        <PinSub pinname="PA9" signalname="USART1_TX" signaltype="2"/>
+        <PinSub pinname="PA10" signalname="USART1_RX" signaltype="2"/>
+        <PinSub pinname="PA11" signalname="USBFS_D-" signaltype="2"/>
+        <PinSub pinname="PA12" signalname="USBFS_D+" signaltype="2"/>
+        <PinSub pinname="PA13" signalname="DEBUG_JTMS_SWDIO" signaltype="2"/>
+        <PinSub pinname="PA14" signalname="DEBUG_JTCK_SWCLK" signaltype="2"/>
+        <PinSub pinname="PC10" signalname="UART4_TX" signaltype="2"/>
+        <PinSub pinname="PC11" signalname="UART4_RX" signaltype="2"/>
+        <PinSub pinname="PD0" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PD1" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PD2" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PD3" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PD4" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PD5" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PB4" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PB5" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PB6" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PB7" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PB8" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PB9" signalname="GPIO_Output" signaltype="3"/>
+        <PinSub pinname="PE0" signalname="GPIO_Input" signaltype="3"/>
+    </PINInfo>
+    <ProjectInfomation>
+        <ProjectName>T1</ProjectName>
+        <ProjectLocation>E:/W-Workdir/YSL/T1_firmware</ProjectLocation>
+        <ToolchainIDE>MDK_V5</ToolchainIDE>
+        <ARMCompiler>0</ARMCompiler>
+        <KeepUserCode>true</KeepUserCode>
+        <NotUsedPinAnalog>false</NotUsedPinAnalog>
+        <CodeSplitIP>true</CodeSplitIP>
+        <AddNecessaryFileFlag>false</AddNecessaryFileFlag>
+        <MinHeapSize>0x400</MinHeapSize>
+        <MinStackSize>0x800</MinStackSize>
+        <UseFirmware>false</UseFirmware>
+        <PackageVersion></PackageVersion>
+    </ProjectInfomation>
+</Root>
